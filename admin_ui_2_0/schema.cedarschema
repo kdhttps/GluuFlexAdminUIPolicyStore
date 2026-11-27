@@ -1,3 +1,20 @@
+namespace Acc {
+}
+
+namespace Acme {
+  entity Access_token = {
+    aud: String,
+    exp: Long,
+    iat: Long,
+    iss: TrustedIssuer,
+    jti?: String,
+    nbf?: Long,
+    scope?: Set<String>
+  };
+
+  entity TrustedIssuer;
+}
+
 namespace GluuFlexAdminUI {
   type Context = {
     current_time?: Long,
